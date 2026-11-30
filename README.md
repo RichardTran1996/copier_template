@@ -19,7 +19,7 @@ uvx copier copy gh:RichardTran1996/copier_template my-new-repo
 Link an existing repo (commit your work first):
 
 ```powershell
-uvx copier copy --overwrite --data project_name=my-project gh:RichardTran1996/copier_template .
+uvx copier copy --defaults --overwrite gh:RichardTran1996/copier_template .
 ```
 
 Pull in template changes (the repo must be clean; tag a new template version first):
