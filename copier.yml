@@ -12,7 +12,7 @@ _skip_if_exists:
 project_name:
   type: str
   help: Distribution name (kebab-case), e.g. copier-org-repo
-  default: my-project
+  default: "{{ _folder_name | lower | replace('_', '-') }}"
   validator: >-
     {% if not (project_name | regex_search('^[a-z][a-z0-9-]*$')) %}
     Use lowercase letters, digits and dashes only.
